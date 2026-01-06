@@ -1,0 +1,3482 @@
+# Copyright (C) 2019 Webinane
+# This file is distributed under the This theme or plugin is comprised of two parts. (1) the PHP code and integrated HTML are licensed under the General Public License (GPL). You will find a copy of the GPL in the same directory as this text file. (2) All other parts, but not limited to the CSS code, images, and design are licensed according to the license purchased from Envato.  Read more about licensing here: http://themeforest.net/licenses.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Homy\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/deeds2\n"
+"POT-Creation-Date: 2024-05-14 22:05+0500\n"
+"PO-Revision-Date: 2020-06-09 17:39+0500\n"
+"Last-Translator: Muhibbur <muhibbur@gmail.com>\n"
+"Language-Team: Template Path <templatepath@gmail.com>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
+"X-Domain: deeds2\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-KeywordsList: esc_html_e;esc_attr_e;_e;esc_html__;esc_attr__\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../404.php:43
+msgid "Oops!"
+msgstr ""
+
+#: ../404.php:46 ../404.php:82 ../archive.php:57 ../archive.php:58
+#: ../archive.php:105 ../author.php:43 ../author.php:44 ../author.php:91
+#: ../category.php:42 ../category.php:43 ../category.php:90
+#: ../header-coming-soon.php:56 ../header.php:50 ../index.php:42
+#: ../index.php:43 ../index.php:90 ../page.php:38 ../page.php:39 ../page.php:86
+#: ../search.php:42 ../search.php:43 ../search.php:90 ../single-project.php:53
+#: ../tag.php:40 ../tag.php:41 ../tag.php:84 ../templates/banner/banner.php:34
+#: ../templates/banner/banner.php:35 ../templates/banner/banner.php:82
+#: ../templates/footer/footer_v3.php:53 ../templates/footer/footer_v3.php:62
+#: ../templates/footer/footer_v3.php:68 ../templates/footer/footer_v5.php:70
+#: ../templates/footer/footer_v7.php:36
+msgid "Awesome Image"
+msgstr ""
+
+#: ../404.php:52
+msgid "It looks like you're lost."
+msgstr ""
+
+#: ../404.php:61
+msgid ""
+"The page you're looking for isn't available. Try to search again or use the "
+"go to"
+msgstr ""
+
+#: ../404.php:71
+msgid "Back to home"
+msgstr ""
+
+#: ../comments.php:52
+msgid "Comment navigation"
+msgstr ""
+
+#: ../comments.php:55
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: ../comments.php:58
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: ../comments.php:65
+msgid "Comments are closed."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:455
+msgid "Something went wrong. Please refresh the page and try again!"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:601
+msgid "Please define default parameters in the form of an array."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:606
+msgid "Please define an SVG icon filename."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:715
+msgid "Welcome"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:722
+msgid "Requirements"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:726
+msgid "Child"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:732
+msgid "License"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:740
+msgid "Plugins"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:748 ../demo-import/class-merlin.php:2097
+msgid "Content"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:754
+msgid "Ready"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:859 ../demo-import/class-merlin.php:967
+msgid "The welcome step has been displayed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:872
+msgid "System Health Check"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1061
+msgid "The license activation step has been displayed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1131
+msgid "The child theme installation step has been displayed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1219
+#: ../includes/library/class-tgm-plugin-activation.php:4719
+msgid "Required"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1220
+msgid "req"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1260
+msgid "The plugin installation step has been displayed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1306
+msgid "Select Demo"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1344
+msgid "The content import step has been displayed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1424
+msgid "The final step has been displayed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1501
+msgid "The existing child theme was activated"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1518
+msgid "The newly generated child theme was activated"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1539
+msgid ""
+"Yikes! The theme activation failed. Please try again or contact support."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1548
+msgid "Please add your license key before attempting to activate one."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1561
+msgid "The license activation was performed with the following results"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1607 ../demo-import/class-merlin.php:1648
+msgid "An error occurred, please try again."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1620
+#, php-format
+msgid "Your license key expired on %s."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1626
+msgid "Your license key has been disabled."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1630
+msgid ""
+"This appears to be an invalid license key. Please try again or contact "
+"support."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1635
+msgid "Your license is not active for this URL."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1640
+#, php-format
+msgid "This appears to be an invalid license key for %s."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1644
+msgid "Your license key has reached its activation limit."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1738
+msgid "The child theme functions.php content was generated"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1769
+msgid "The child theme style.css content was generated"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1803
+msgid ""
+"The child theme screenshot was copied to the child theme, with the following "
+"result"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1805
+msgid "The child theme screenshot was not generated, because of these results"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1834
+msgid "Activating"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1850
+msgid "Updating"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1866 ../demo-import/class-merlin.php:1882
+#: ../demo-import/class-merlin.php:2100 ../demo-import/class-merlin.php:2113
+#: ../demo-import/class-merlin.php:2126 ../demo-import/class-merlin.php:2139
+#: ../demo-import/class-merlin.php:2152 ../demo-import/class-merlin.php:2165
+#: ../demo-import/class-merlin.php:2209
+msgid "Installing"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1874
+msgid "A plugin with the following data will be processed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1886
+msgid "A plugin with the following data was processed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1895 ../demo-import/class-merlin.php:2101
+#: ../demo-import/class-merlin.php:2114 ../demo-import/class-merlin.php:2127
+#: ../demo-import/class-merlin.php:2140 ../demo-import/class-merlin.php:2153
+#: ../demo-import/class-merlin.php:2166
+msgid "Success"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1918
+msgid ""
+"The content importer AJAX call failed to start, because of incorrect data"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1923
+msgid "Invalid content!"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1934
+msgid "The content import AJAX call will be executed with this import data"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1976
+msgid "The content import AJAX call failed with this passed data"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:1987
+msgid "Error"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2001
+msgid ""
+"The content importer AJAX call for retrieving total content import items "
+"failed to start, because of incorrect data."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2006
+msgid "Invalid data!"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2098
+msgid "Demo content data."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2099 ../demo-import/class-merlin.php:2112
+#: ../demo-import/class-merlin.php:2125 ../demo-import/class-merlin.php:2138
+#: ../demo-import/class-merlin.php:2151 ../demo-import/class-merlin.php:2164
+msgid "Pending"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2110
+msgid "Widgets"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2111
+msgid "Sample widgets data."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2123
+msgid "Revolution Slider"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2124
+msgid "Sample Revolution sliders data."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2136
+msgid "Options"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2137
+msgid "Sample theme options data."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2149
+msgid "Redux Options"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2150
+msgid "Redux framework options."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2162
+msgid "After import setup"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2163
+msgid "After import setup."
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2193
+msgid "The revolution slider import was executed"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2230
+msgid "The home page was set"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2240
+msgid "The blog page was set"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2255
+msgid "The Hello world post status was set to draft"
+msgstr ""
+
+#: ../demo-import/class-merlin.php:2279
+msgid ""
+"This predefined demo import does not have the name parameter: "
+"import_file_name"
+msgstr ""
+
+#: ../demo-import/importer/WXRImporter.php:949
+#: ../demo-import/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:949
+#, php-format
+msgid "Failed to import term: %s - %s"
+msgstr ""
+
+#: ../demo-import/importer/WXRImporter.php:2323
+#: ../demo-import/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2324
+msgid "Starting remapping of featured images"
+msgstr ""
+
+#: ../demo-import/importer/WXRImporter.php:2332
+#: ../demo-import/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2333
+#, php-format
+msgid "Remapping featured image ID %d to new ID %d for post ID %d"
+msgstr ""
+
+#: ../demo-import/includes/class-merlin-customizer-importer.php:57
+#, php-format
+msgid "Error: The customizer import file is missing! File path: %s"
+msgstr ""
+
+#: ../demo-import/includes/class-merlin-customizer-importer.php:70
+msgid ""
+"Error: The customizer import file does not have any content in it. Please "
+"make sure to use the correct customizer import file."
+msgstr ""
+
+#: ../demo-import/includes/class-merlin-customizer-importer.php:80
+msgid ""
+"Error: The customizer import file is not in a correct format. Please make "
+"sure to use the correct customizer import file."
+msgstr ""
+
+#: ../demo-import/includes/class-merlin-customizer-importer.php:86
+msgid ""
+"Error: The customizer import file is not suitable for current theme. You can "
+"only import customizer settings for the same theme or a child theme."
+msgstr ""
+
+#: ../demo-import/includes/class-merlin-widget-importer.php:328
+msgid "No results for widget import!"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:63
+msgid "YogsThemes Import"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:66
+#, php-format
+msgid "%1$s%2$s Themes &lsaquo; Theme Setup: %3$s%4$s"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:67
+msgid "Return to the dashboard"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:68
+msgid "Disable this wizard"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:70
+msgid "Skip"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:71
+#: ../ere-templates/property/property-submit.php:136
+msgid "Next"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:72
+msgid "Start"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:73
+msgid "Cancel"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:74 ../demo-import/merlin-config.php:75
+#: ../demo-import/merlin-config.php:76
+#: ../includes/library/class-tgm-plugin-activation.php:5607
+msgid "Install"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:77
+msgid "Import"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:78
+#: ../includes/library/class-tgm-plugin-activation.php:5625
+msgid "Activate"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:79
+msgid "Later"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:82
+#, php-format
+msgid "Activate %s"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:84
+#, php-format
+msgid "%s is Activated"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:86
+msgid "Enter your license key to enable remote updates and theme support."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:87
+msgid "License key"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:88
+msgid "The theme is already registered, so you can go to the next step!"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:89
+msgid "Your theme is activated! Remote updates and theme support are enabled."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:90
+msgid "Need help?"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:93
+#, php-format
+msgid "Welcome to %s"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:94
+msgid "Hi. Welcome back"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:95
+msgid ""
+"This wizard will set up your theme, install plugins, and import content. It "
+"is optional & should take only a few minutes."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:96
+msgid ""
+"You may have already run this theme setup wizard. If you would like to "
+"proceed anyway, click on the \"Start\" button below."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:98
+msgid "Install Child Theme"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:99
+msgid "You're good to go!"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:100
+msgid ""
+"Let's build & activate a child theme so you may easily make theme changes."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:101
+msgid ""
+"Your child theme has already been installed and is now activated, if it "
+"wasn't already."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:102
+msgid "Learn about child themes"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:103
+msgid ""
+"Awesome. Your child theme has already been installed and is now activated."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:104
+msgid "Awesome. Your child theme has been created and is now activated."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:106
+#: ../includes/library/class-tgm-plugin-activation.php:679
+msgid "Install Plugins"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:107
+msgid "You're up to speed!"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:108
+msgid ""
+"Let's install some essential WordPress plugins to get your site up to speed."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:109
+msgid ""
+"The required WordPress plugins are all installed and up to date. Press "
+"\"Next\" to continue the setup wizard."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:110 ../demo-import/merlin-config.php:114
+msgid "Advanced"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:112
+msgid "Import Content"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:113
+msgid ""
+"Let's import content to your website, to help you get familiar with the "
+"theme."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:116
+msgid "All done. Have fun!"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:119
+#, php-format
+msgid "Your theme has been all set up. Enjoy your new theme by %s."
+msgstr ""
+
+#: ../demo-import/merlin-config.php:120
+msgid "Extras"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:121
+msgid "View your website"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:122
+msgid "5 Star For Project Homy"
+msgstr ""
+
+#: ../demo-import/merlin-config.php:123
+msgid "Get Homy Theme Support"
+msgstr ""
+
+#: ../demo-import/merlin-filters.php:89
+msgid "Main Demo"
+msgstr ""
+
+#: ../demo-import/merlin-filters.php:100
+msgid ""
+"After you import this demo, you will have to setup the slider separately."
+msgstr ""
+
+#: ../ere-templates/account/login.php:27
+msgid "Username or email address"
+msgstr ""
+
+#: ../ere-templates/account/login.php:32
+#: ../ere-templates/account/register.php:39
+msgid "Password"
+msgstr ""
+
+#: ../ere-templates/account/login.php:37
+msgid "Remember me"
+msgstr ""
+
+#: ../ere-templates/account/login.php:44
+msgid "Lost password"
+msgstr ""
+
+#: ../ere-templates/account/login.php:49
+#: ../ere-templates/single-property/contact-agent-not-login.php:9
+#: ../templates/header/default-header.php:43
+#: ../templates/header/header_v2.php:43 ../templates/header/header_v3.php:35
+#: ../templates/header/header_v5.php:35 ../templates/header/header_v7.php:44
+msgid "Login"
+msgstr ""
+
+#: ../ere-templates/account/login.php:64
+msgid "Back to Login"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:73
+msgid "Account Settings"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:89
+msgid ""
+"Your current account type is set to agent, if you want to remove your agent "
+"account, and return to normal account, you must click the button below"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:91
+msgid ""
+"Your account need to be approved by admin to become an agent, if you want to "
+"return to normal account, you must click the button below"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:97
+msgid "Agent Account"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:103
+msgid "Become an Agent"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:108
+msgid "Remove Agent Account"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:127
+#: ../ere-templates/account/my-profile.php:139
+msgid "User Avatar"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:151
+msgid "Update Profile Picture"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:159
+msgid "First Name"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:168
+msgid "Last Name"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:177
+#: ../ere-templates/account/register.php:33
+#: ../ere-templates/shortcodes/agency/agency.php:273
+#: ../includes/functions/functions.php:507
+msgid "Email"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:185
+#: ../ere-templates/shortcodes/agency/agency.php:261
+msgid "Mobile"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:195
+msgid "About me"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:205
+msgid "Company"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:216
+msgid "Position"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:227
+msgid "Office Number"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:238
+msgid "Office Address"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:249
+#: ../ere-templates/shortcodes/agency/agency.php:285
+msgid "Licenses"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:261
+#: ../ere-templates/shortcodes/agency/agency.php:267
+msgid "Fax"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:272
+msgid "Website URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:283
+msgid "Skype"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:293
+msgid "Facebook URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:304
+msgid "Twitter URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:315
+msgid "Linkedin URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:326
+msgid "Instagram URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:337
+msgid "Pinterest URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:348
+msgid "Youtube URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:359
+msgid "Vimeo URL"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:369
+msgid "Update Profile"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:374
+msgid "Change password"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:382
+msgid "Old Password"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:389
+msgid "New Password "
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:396
+msgid "Confirm Password"
+msgstr ""
+
+#: ../ere-templates/account/my-profile.php:405
+msgid "Update Password"
+msgstr ""
+
+#: ../ere-templates/account/register.php:29
+msgid "Username"
+msgstr ""
+
+#: ../ere-templates/account/register.php:43
+msgid "Retype Password"
+msgstr ""
+
+#: ../ere-templates/account/register.php:67
+msgid "Register"
+msgstr ""
+
+#: ../ere-templates/account/reset-password.php:18
+msgid "Enter your username or email"
+msgstr ""
+
+#: ../ere-templates/account/reset-password.php:26
+msgid "Get new password"
+msgstr ""
+
+#: ../ere-templates/archive-agent.php:115
+#: ../ere-templates/archive-property.php:211
+#: ../ere-templates/property/advanced-search.php:630
+#: ../ere-templates/shortcodes/agency/agency.php:296
+#: ../ere-templates/shortcodes/agent/agent.php:293
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:607
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:622
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:635
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:650
+#: ../ere-templates/shortcodes/property-search/property-search.php:636
+#: ../ere-templates/shortcodes/property-search/property-search.php:649
+#: ../ere-templates/shortcodes/property-search/property-search.php:660
+#: ../ere-templates/shortcodes/property-search/property-search.php:674
+msgid "No item found"
+msgstr ""
+
+#: ../ere-templates/archive-agent/action.php:14 ../searchform.php:18
+msgid "Search..."
+msgstr ""
+
+#: ../ere-templates/archive-agent/action.php:23
+#: ../ere-templates/archive-property/action.php:38
+#: ../ere-templates/property/advanced-search.php:570
+#: ../ere-templates/shortcodes/agency/agency.php:116
+msgid "Sort By"
+msgstr ""
+
+#: ../ere-templates/archive-agent/action.php:26
+#: ../ere-templates/shortcodes/agency/agency.php:121
+msgid "Name (A to Z)"
+msgstr ""
+
+#: ../ere-templates/archive-agent/action.php:31
+#: ../ere-templates/shortcodes/agency/agency.php:126
+msgid "Name (Z to A)"
+msgstr ""
+
+#: ../ere-templates/archive-agent/action.php:36
+#: ../ere-templates/archive-property/action.php:68
+#: ../ere-templates/property/advanced-search.php:600
+#: ../ere-templates/shortcodes/agency/agency.php:131
+msgid "Date (Old to New)"
+msgstr ""
+
+#: ../ere-templates/archive-agent/action.php:41
+#: ../ere-templates/archive-property/action.php:73
+#: ../ere-templates/property/advanced-search.php:605
+#: ../ere-templates/shortcodes/agency/agency.php:136
+msgid "Date (New to Old)"
+msgstr ""
+
+#: ../ere-templates/archive-agent/heading.php:11
+msgid "Agents"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:18
+msgid "All"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:43
+#: ../ere-templates/property/advanced-search.php:575
+msgid "Default Order"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:48
+#: ../ere-templates/loop/property-grid-two.php:120
+#: ../ere-templates/loop/property-grid.php:120
+#: ../ere-templates/loop/property-list-two.php:122
+#: ../ere-templates/loop/property-list.php:136
+#: ../ere-templates/loop/property.php:120
+#: ../ere-templates/property/advanced-search.php:580
+msgid "Featured"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:53
+#: ../ere-templates/property/advanced-search.php:585
+msgid "Most Viewed"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:58
+#: ../ere-templates/property/advanced-search.php:590
+msgid "Price (Low to High)"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:63
+#: ../ere-templates/property/advanced-search.php:595
+msgid "Price (High to Low)"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:79
+#: ../ere-templates/property/advanced-search.php:610
+msgid "View as List"
+msgstr ""
+
+#: ../ere-templates/archive-property/action.php:83
+#: ../ere-templates/property/advanced-search.php:613
+msgid "View as Grid"
+msgstr ""
+
+#: ../ere-templates/archive-property/heading.php:38
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:587
+#: ../ere-templates/shortcodes/property-search/property-search.php:619
+#: ../ere-templates/taxonomy/agency-detail.php:313
+msgid "Properties"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:141
+msgid "$"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:146
+#: ../includes/classes/visual-composer.php:455
+msgid "Yes"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:147
+msgid "No"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:148
+#: ../ere-templates/class-ere-public.php:292
+msgid "Processing, Please wait..."
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:149
+msgid "Sending email, Please wait..."
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:164
+#: ../ere-templates/class-ere-public.php:172
+msgid "Sending user info, please wait..."
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:180
+msgid "Information!"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:181
+msgid "Only allowed to compare up to 4 properties!"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:182
+msgid "Compare Page Not Found!"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:193
+#: ../ere-templates/class-ere-public.php:252
+msgid "Valid file formats"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:195
+msgid "Are you sure you want to become an agent."
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:196
+msgid ""
+"Are you sure you want to leave agent account and comeback normal account."
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:240
+msgid "no more than"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:241
+msgid "file(s)"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:242
+#: ../ere-templates/property/submit-property/floors.php:124
+#: ../ere-templates/property/submit-property/media.php:76
+msgid "Choose image"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:243
+msgid "Floor Description"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:244
+#: ../ere-templates/property/submit-property/floors.php:113
+msgid "Floor Image"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:245
+msgid "Floor Price Postfix"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:246
+msgid "Floor Price"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:247
+msgid "Floor Bathrooms"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:248
+msgid "Floor Bedrooms"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:249
+msgid "Floor Size Postfix"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:250
+msgid "Floor Size"
+msgstr ""
+
+#: ../ere-templates/class-ere-public.php:251
+#: ../ere-templates/property/submit-property/floors.php:39
+msgid "Floor Name"
+msgstr ""
+
+#: ../ere-templates/global/social-share.php:28
+msgid "Facebook"
+msgstr ""
+
+#: ../ere-templates/global/social-share.php:33
+msgid "Twitter"
+msgstr ""
+
+#: ../ere-templates/global/social-share.php:38
+msgid "LinkedIn"
+msgstr ""
+
+#: ../ere-templates/global/social-share.php:43
+msgid "Tumblr"
+msgstr ""
+
+#: ../ere-templates/global/social-share.php:49
+msgid "Pinterest"
+msgstr ""
+
+#: ../ere-templates/global/social-share.php:54
+msgid "Whats App"
+msgstr ""
+
+#: ../ere-templates/loop/property-grid-two.php:173
+#: ../ere-templates/loop/property-grid-two.php:185
+#: ../ere-templates/loop/property-grid-two.php:194
+#: ../ere-templates/loop/property-list.php:175
+#: ../ere-templates/loop/property-list.php:187
+#: ../ere-templates/loop/property-list.php:196
+#: ../ere-templates/loop/property.php:180
+#: ../ere-templates/loop/property.php:192
+#: ../ere-templates/loop/property.php:201
+msgid "Icon"
+msgstr ""
+
+#: ../ere-templates/loop/property-list-two.php:176
+msgid "Beds"
+msgstr ""
+
+#: ../ere-templates/loop/property-list-two.php:176
+msgid "Bed"
+msgstr ""
+
+#: ../ere-templates/loop/property-list-two.php:183
+msgid "Baths"
+msgstr ""
+
+#: ../ere-templates/loop/property-list-two.php:183
+msgid "Bath"
+msgstr ""
+
+#: ../ere-templates/property/advanced-search.php:555
+msgid "Save Search"
+msgstr ""
+
+#: ../ere-templates/property/advanced-search.php:563
+msgid "Results"
+msgstr ""
+
+#: ../ere-templates/property/compare-button.php:8
+#: ../ere-templates/property/compare-listing.php:7
+#: ../ere-templates/single-property/header.php:99
+msgid "Compare"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:193
+#: ../ere-templates/property/property-submit.php:82
+#: ../ere-templates/property/submit-property/type.php:25
+#: ../ere-templates/single-property/description.php:54
+#: ../includes/library/class-tgm-plugin-activation.php:5271
+msgid "Type"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:200
+#: ../ere-templates/property/submit-property/type.php:36
+#: ../includes/library/class-tgm-plugin-activation.php:5281
+msgid "Status"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:206
+#: ../ere-templates/single-property/features.php:162
+#: ../ere-templates/single-property/floors.php:68
+msgid "Size"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:212
+msgid "Land Area"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:218
+#: ../ere-templates/property/submit-property/details.php:46
+#: ../ere-templates/single-property/features.php:138
+msgid "Rooms"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:224
+#: ../ere-templates/property/submit-property/details.php:55
+#: ../ere-templates/property/submit-property/floors.php:92
+#: ../ere-templates/single-property/description.php:39
+#: ../ere-templates/single-property/features.php:144
+#: ../ere-templates/single-property/floors.php:79
+msgid "Bedrooms"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:231
+#: ../ere-templates/property/submit-property/details.php:65
+#: ../ere-templates/property/submit-property/floors.php:103
+#: ../ere-templates/single-property/description.php:46
+#: ../ere-templates/single-property/features.php:150
+#: ../ere-templates/single-property/floors.php:85
+msgid "Bathrooms"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:238
+#: ../ere-templates/property/submit-property/details.php:75
+#: ../ere-templates/single-property/features.php:185
+msgid "Garages"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:245
+msgid "Garages Size"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:251
+#: ../ere-templates/property/submit-property/details.php:95
+#: ../ere-templates/single-property/features.php:156
+msgid "Year Built"
+msgstr ""
+
+#: ../ere-templates/property/compare.php:326
+msgid "No item compare"
+msgstr ""
+
+#: ../ere-templates/property/favorite.php:26
+#: ../ere-templates/property/favorite.php:34
+msgid "It is my favorite"
+msgstr ""
+
+#: ../ere-templates/property/favorite.php:29
+#: ../ere-templates/property/favorite.php:34
+msgid "Add to Favorite"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:38
+msgid ""
+"You are not yet subscribed to a listing! Before you can list a property, you "
+"must select a listing package. Click the button below to select a listing "
+"package."
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:39
+msgid "Get a Listing Package"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:42
+msgid ""
+"Your current listing package has expired! Please click the button below to "
+"select a new listing package."
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:43
+#: ../ere-templates/property/property-submit.php:47
+msgid "Upgrade Listing Package"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:46
+msgid ""
+"Your current listing package doesn't allow you to publish any more "
+"properties! Please click the button below to select a new listing package."
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:76
+msgid "Title & Description"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:79
+#: ../ere-templates/taxonomy/agency-detail.php:319
+msgid "Location"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:85
+#: ../ere-templates/property/submit-property/price.php:35
+#: ../ere-templates/single-property/features.php:107
+#: ../ere-templates/single-property/features.php:120
+#: ../ere-templates/single-property/floors.php:92
+msgid "Price"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:88
+#: ../ere-templates/single-property/features.php:75
+msgid "Features"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:91
+msgid "Details"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:94
+msgid "Media"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:97
+msgid "Floors"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:100
+#: ../ere-templates/single-agent/agent-info.php:287
+#: ../ere-templates/single-property/contact-agent.php:12
+#: ../ere-templates/taxonomy/agency-detail.php:254
+msgid "Contact"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:103
+#: ../ere-templates/property/submit-property/private_note.php:15
+msgid "Private Note"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:131
+msgid "Previous"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:133
+msgid "Show All Fields"
+msgstr ""
+
+#: ../ere-templates/property/property-submit.php:133
+msgid "Show All"
+msgstr ""
+
+#: ../ere-templates/property/search-fields/property_feature.php:23
+msgid "Amenities"
+msgstr ""
+
+#: ../ere-templates/property/search-fields/property_status.php:18
+msgid "Property Status"
+msgstr ""
+
+#: ../ere-templates/property/search-fields/property_status.php:21
+msgid "All Status"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:16
+msgid "Contact Information"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:22
+msgid "What to display in contact information box?"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:26
+msgid "My profile information"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:32
+msgid "Other contact"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:38
+msgid "Other contact Name"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:43
+msgid "Other contact Email"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:48
+msgid "Other contact Phone"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/contact.php:53
+msgid "Other contact more info"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/details.php:18
+msgid "Property Details"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/details.php:103
+#: ../ere-templates/single-property/features.php:95
+#: ../ere-templates/single-property/header.php:73
+msgid "Property ID"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/details.php:205
+msgid "Additional details"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/details.php:210
+#: ../includes/resource/options/sidebar_setting.php:56
+msgid "Title"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/details.php:211
+msgid "Value"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/details.php:222
+msgid "Add New"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/features.php:44
+msgid "Property Features"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:15
+msgid "Floor Plans"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:21
+msgid "Enable"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:24
+msgid "Disable"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:50
+msgid "Floor Price (Only digits)"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:60
+msgid "Price Postfix"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:71
+msgid "Floor Size (Only digits)"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:81
+msgid "Size Postfix"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:131
+msgid "Plan Description"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/floors.php:152
+msgid "Add More"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:23
+msgid "Property Location"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:32
+#: ../ere-templates/single-property/location.php:46
+msgid "Address"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:35
+msgid "Enter property address"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:42
+msgid "Country"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:62
+msgid "Province / State"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:76
+msgid "City / Town"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:90
+msgid "Neighborhood"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:104
+msgid "Postal Code / Zip"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:115
+msgid "Google Map Location"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:127
+msgid "Google Maps latitude"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:131
+msgid "Google Maps longitude"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:135
+msgid "Place the pin the address above"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:136
+msgid "Pin address"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/location.php:138
+msgid "Reset Marker"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:16
+msgid "Property Media"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:22
+msgid "Photo Gallery"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:29
+#: ../ere-templates/property/submit-property/media.php:46
+msgid "Drag and drop file here"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:31
+#: ../ere-templates/property/submit-property/media.php:48
+msgid "or"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:33
+msgid "Select Images"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:38
+#: ../ere-templates/single-property/attachments.php:12
+msgid "File Attachments"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:50
+msgid "Select Files"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:62
+msgid "Video URL"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:64
+msgid "YouTube, Vimeo"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/media.php:69
+msgid "Image 360"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:18
+msgid "Property Price"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:39
+#, php-format
+msgid "Example Value: 12345%s05"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:45
+msgid "Unit"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:48
+msgid "None"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:49
+msgid "Thousand"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:50
+msgid "Million"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:51
+msgid "Billion"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:62
+msgid "Before Price Label (ex: Start From)"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:72
+msgid "After Price Label (ex: Per Month)"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/price.php:83
+msgid "Price on Call"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/private_note.php:21
+msgid ""
+"Create a private note for this property, it will not be displayed to public"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/title-des.php:18
+#: ../ere-templates/property/submit-property/title_des.php:17
+msgid "Property Title"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/title-des.php:27
+#: ../ere-templates/property/submit-property/title_des.php:34
+msgid "Property Description"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/type.php:16
+#: ../ere-templates/single-property/features.php:126
+msgid "Property Type"
+msgstr ""
+
+#: ../ere-templates/property/submit-property/type.php:47
+#: ../ere-templates/single-property/features.php:176
+msgid "Label"
+msgstr ""
+
+#: ../ere-templates/shortcodes/agency/agency.php:107
+msgid "Name or Location"
+msgstr ""
+
+#: ../ere-templates/shortcodes/agency/agency.php:255
+msgid "Phone"
+msgstr ""
+
+#: ../ere-templates/shortcodes/agency/agency.php:279
+msgid "Website"
+msgstr ""
+
+#: ../ere-templates/shortcodes/property-advanced-search/property-advanced-search.php:329
+#: ../ere-templates/shortcodes/property-search/property-search.php:395
+msgid "Search"
+msgstr ""
+
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:111
+#: ../ere-templates/shortcodes/property-search/property-search.php:127
+msgid "We didn't find any results, you can retry with other keyword."
+msgstr ""
+
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:367
+msgid "Advanced Search"
+msgstr ""
+
+#: ../ere-templates/shortcodes/property-search-map/property-search-map.php:590
+#: ../ere-templates/shortcodes/property-search/property-search.php:621
+msgid " No property found"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:89
+msgid "View All Properties"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:111
+msgid "Location: "
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:118
+#: ../ere-templates/taxonomy/agency-detail.php:133
+#: ../ere-templates/taxonomy/agency-detail.php:147
+msgid "Phone: "
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:125
+msgid "Email: "
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:127
+#: ../ere-templates/single-agent/agent-info.php:138
+msgid "Website:"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:136
+#: ../ere-templates/taxonomy/agency-detail.php:168
+msgid "Website: "
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:228
+msgid "Agency:"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:242
+msgid "Company:"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:250
+msgid "Licenses:"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:258
+msgid "Phone:"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:266
+msgid "Location:"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:277
+#: ../ere-templates/single-property/description.php:79
+#: ../ere-templates/single-property/features.php:72
+#: ../ere-templates/taxonomy/agency-detail.php:243
+#: ../ere-templates/taxonomy/agency-detail.php:308
+msgid "Overview"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:292
+#: ../ere-templates/taxonomy/agency-detail.php:259
+msgid " Full Name *"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:293
+#: ../ere-templates/single-property/contact-agent.php:268
+#: ../ere-templates/taxonomy/agency-detail.php:260
+msgid "Full Name"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:294
+#: ../ere-templates/single-property/contact-agent.php:269
+#: ../ere-templates/taxonomy/agency-detail.php:261
+msgid "Please enter your Name!"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:298
+#: ../ere-templates/single-agent/agent-info.php:304
+#: ../ere-templates/taxonomy/agency-detail.php:265
+#: ../ere-templates/taxonomy/agency-detail.php:271
+msgid " Your Phone*"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:299
+#: ../ere-templates/single-property/contact-agent.php:275
+#: ../ere-templates/taxonomy/agency-detail.php:266
+msgid "Phone Number"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:300
+#: ../ere-templates/single-property/contact-agent.php:277
+#: ../ere-templates/taxonomy/agency-detail.php:267
+msgid "Please enter your Phone!"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:305
+#: ../ere-templates/single-property/contact-agent.php:283
+#: ../ere-templates/taxonomy/agency-detail.php:272
+msgid "Email Address"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:307
+#: ../ere-templates/single-property/contact-agent.php:285
+#: ../ere-templates/taxonomy/agency-detail.php:274
+msgid "Your Email address is not Valid!"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:308
+#: ../ere-templates/single-property/contact-agent.php:286
+#: ../ere-templates/taxonomy/agency-detail.php:275
+msgid "Please enter your Email!"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:313
+#: ../ere-templates/taxonomy/agency-detail.php:280
+msgid "Message*"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:314
+#: ../ere-templates/taxonomy/agency-detail.php:281
+msgid "Hello, I am interested in [Califronia Apartments]"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:315
+#: ../ere-templates/single-property/contact-agent.php:294
+#: ../ere-templates/taxonomy/agency-detail.php:282
+msgid "Please enter your Message!"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-info.php:323
+#: ../ere-templates/taxonomy/agency-detail.php:290
+msgid "Inquiry"
+msgstr ""
+
+#: ../ere-templates/single-agent/agent-property.php:45
+msgid "Listing"
+msgstr ""
+
+#: ../ere-templates/single-agent/other-agent.php:39
+msgid "Other Agents"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:28
+#: ../ere-templates/single-property/review.php:27
+msgid "Ratings & Reviews"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:110
+#: ../ere-templates/single-property/review.php:124
+msgid "Waiting for approval"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:122
+#: ../ere-templates/single-property/review.php:136
+msgid "Login for Review"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:125
+#: ../ere-templates/single-agent/review.php:131
+#: ../ere-templates/single-property/review.php:139
+#: ../ere-templates/single-property/review.php:146
+msgid "Write a Review"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:135
+#: ../ere-templates/single-agent/review.php:151
+#: ../ere-templates/single-property/review.php:152
+#: ../ere-templates/single-property/review.php:173
+msgid "Your review"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:137
+#: ../ere-templates/single-property/review.php:155
+msgid "Submit Review"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:147
+#: ../ere-templates/single-property/review.php:166
+msgid "Rate This Property"
+msgstr ""
+
+#: ../ere-templates/single-agent/review.php:153
+#: ../ere-templates/single-property/review.php:176
+msgid "Update Review"
+msgstr ""
+
+#: ../ere-templates/single-property/attachments.php:32
+msgid "Download"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent-not-login.php:6
+msgid ""
+"Please login or register to view contact information for this agent/owner"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:78
+#: ../ere-templates/single-property/contact-agent.php:106
+msgid "Property Agent"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:79
+#: ../ere-templates/single-property/contact-agent.php:107
+msgid "Agent"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:82
+msgid "Property Seller"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:83
+msgid "Seller"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:132
+msgid "Location :"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:138
+msgid "Phone :"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:144
+msgid "Email :"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:150
+msgid "Website :"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:204
+#: ../ere-templates/single-property/contact-agent.php:206
+msgid "Other Properties"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:234
+msgid "Name: "
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:292
+msgid "Message"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:292
+#, php-format
+msgid "Hello, I am interested in [%s]"
+msgstr ""
+
+#: ../ere-templates/single-property/contact-agent.php:304
+msgid "Submit Request"
+msgstr ""
+
+#: ../ere-templates/single-property/description.php:26
+msgid "Property Overview"
+msgstr ""
+
+#: ../ere-templates/single-property/description.php:39
+msgid "Bedroom"
+msgstr ""
+
+#: ../ere-templates/single-property/description.php:46
+msgid "Bathroom"
+msgstr ""
+
+#: ../ere-templates/single-property/description.php:62
+msgid "Posted"
+msgstr ""
+
+#: ../ere-templates/single-property/features.php:79
+msgid "Video"
+msgstr ""
+
+#: ../ere-templates/single-property/features.php:83
+msgid "Virtual Tour"
+msgstr ""
+
+#: ../ere-templates/single-property/features.php:132
+msgid "Property status"
+msgstr ""
+
+#: ../ere-templates/single-property/features.php:169
+msgid "Land area"
+msgstr ""
+
+#: ../ere-templates/single-property/features.php:191
+msgid "Garage Size"
+msgstr ""
+
+#: ../ere-templates/single-property/floors.php:23
+msgid "Floor"
+msgstr ""
+
+#: ../ere-templates/single-property/google-map-directions.php:41
+msgid "Get Directions"
+msgstr ""
+
+#: ../ere-templates/single-property/google-map-directions.php:47
+msgid "Enter a location"
+msgstr ""
+
+#: ../ere-templates/single-property/google-map-directions.php:134
+#: ../ere-templates/single-property/google-map-directions.php:138
+#: ../ere-templates/single-property/google-map-directions.php:141
+msgid "Distance:"
+msgstr ""
+
+#: ../ere-templates/single-property/header.php:106
+msgid "Print"
+msgstr ""
+
+#: ../ere-templates/single-property/location.php:52
+msgid "Open on Google Maps"
+msgstr ""
+
+#: ../ere-templates/single-property/location.php:67
+msgid "Country:"
+msgstr ""
+
+#: ../ere-templates/single-property/location.php:73
+msgid "Province / State:"
+msgstr ""
+
+#: ../ere-templates/single-property/location.php:79
+msgid "City / Town:"
+msgstr ""
+
+#: ../ere-templates/single-property/location.php:85
+msgid "Neighborhood:"
+msgstr ""
+
+#: ../ere-templates/single-property/location.php:91
+msgid "Postal code / ZIP:"
+msgstr ""
+
+#: ../ere-templates/single-property/nearby-places.php:54
+msgid "Nearby Places"
+msgstr ""
+
+#: ../ere-templates/single-property/nearby-places.php:135
+msgid "No result!"
+msgstr ""
+
+#: ../ere-templates/single-property/walk-score.php:25
+msgid "Walk Score"
+msgstr ""
+
+#: ../ere-templates/single-property/walk-score.php:31
+#: ../ere-templates/single-property/walk-score.php:42
+msgid "Walk Scores"
+msgstr ""
+
+#: ../ere-templates/single-property/walk-score.php:47
+#: ../ere-templates/single-property/walk-score.php:62
+#: ../ere-templates/single-property/walk-score.php:78
+msgid "View more"
+msgstr ""
+
+#: ../ere-templates/single-property/walk-score.php:57
+msgid "Transit Score"
+msgstr ""
+
+#: ../ere-templates/single-property/walk-score.php:73
+msgid "Bike Score"
+msgstr ""
+
+#: ../ere-templates/single-property/walk-score.php:85
+msgid "An error occurred while fetching walk scores."
+msgstr ""
+
+#: ../ere-templates/taxonomy/agency-agents.php:38
+msgid "Our Agents"
+msgstr ""
+
+#: ../ere-templates/taxonomy/agency-detail.php:127
+msgid "Agents: "
+msgstr ""
+
+#: ../ere-templates/taxonomy/agency-detail.php:140
+#: ../ere-templates/taxonomy/agency-detail.php:161
+msgid "Fax: "
+msgstr ""
+
+#: ../ere-templates/taxonomy/agency-detail.php:154
+msgid "Mobile: "
+msgstr ""
+
+#: ../functions.php:59
+msgid "Main Menu"
+msgstr ""
+
+#: ../functions.php:60
+msgid "Footer Menu"
+msgstr ""
+
+#: ../functions.php:121
+msgid "Default Sidebar"
+msgstr ""
+
+#: ../functions.php:123 ../functions.php:197 ../functions.php:198
+msgid "Widgets in this area will be shown on the right-hand side."
+msgstr ""
+
+#: ../functions.php:130
+msgid "Footer Widget"
+msgstr ""
+
+#: ../functions.php:132 ../functions.php:142 ../functions.php:151
+#: ../functions.php:160 ../functions.php:169 ../functions.php:178
+msgid "Widgets in this area will be shown in Footer Area."
+msgstr ""
+
+#: ../functions.php:140
+msgid "Footer Widget Two"
+msgstr ""
+
+#: ../functions.php:149
+msgid "Footer Widget Three"
+msgstr ""
+
+#: ../functions.php:158
+msgid "Footer Widget Four"
+msgstr ""
+
+#: ../functions.php:167
+msgid "Footer Widget Five"
+msgstr ""
+
+#: ../functions.php:176
+msgid "Footer Widget Six"
+msgstr ""
+
+#: ../functions.php:185
+msgid "Service Widget"
+msgstr ""
+
+#: ../functions.php:187
+msgid "Widgets in this area will be shown in Services Area."
+msgstr ""
+
+#: ../functions.php:195
+msgid "Blog Listing"
+msgstr ""
+
+#: ../functions.php:244
+msgid "strong yellow"
+msgstr ""
+
+#: ../functions.php:249
+msgid "strong white"
+msgstr ""
+
+#: ../functions.php:254
+msgid "light black"
+msgstr ""
+
+#: ../functions.php:259
+msgid "very light gray"
+msgstr ""
+
+#: ../functions.php:264
+msgid "very dark black"
+msgstr ""
+
+#: ../functions.php:272
+msgid "Small"
+msgstr ""
+
+#: ../functions.php:277
+msgid "Normal"
+msgstr ""
+
+#: ../functions.php:282
+msgid "Large"
+msgstr ""
+
+#: ../functions.php:287
+msgid "Huge"
+msgstr ""
+
+#: ../includes/classes/ajax.php:117 ../includes/classes/ajax.php:221
+msgid "Load More"
+msgstr ""
+
+#: ../includes/classes/ajax.php:131 ../includes/classes/ajax.php:139
+#: ../includes/classes/ajax.php:233
+msgid "No More Post"
+msgstr ""
+
+#: ../includes/classes/options.php:34 ../includes/classes/options.php:35
+msgid "HOMY Options"
+msgstr ""
+
+#: ../includes/classes/options.php:214
+msgid "Theme Information 1"
+msgstr ""
+
+#: ../includes/classes/options.php:215 ../includes/classes/options.php:220
+msgid "<p>This is the tab content, HTML is allowed.</p>"
+msgstr ""
+
+#: ../includes/classes/options.php:219
+msgid "Theme Information 2"
+msgstr ""
+
+#: ../includes/classes/options.php:226
+msgid "This is the sidebar content, HTML is allowed."
+msgstr ""
+
+#: ../includes/functions/functions.php:55
+msgid "No class found"
+msgstr ""
+
+#: ../includes/functions/functions.php:132
+msgid "HOMY Plugin"
+msgstr ""
+
+#: ../includes/functions/functions.php:140
+msgid "Contact Form 7"
+msgstr ""
+
+#: ../includes/functions/functions.php:145
+#: ../includes/resource/options/404_setting.php:14
+#: ../includes/resource/options/archive_setting.php:14
+#: ../includes/resource/options/author_setting.php:14
+#: ../includes/resource/options/blog_setting.php:15
+#: ../includes/resource/options/category_setting.php:14
+#: ../includes/resource/options/footer_setting.php:15
+#: ../includes/resource/options/headers_setting.php:14
+#: ../includes/resource/options/search_setting.php:14
+#: ../includes/resource/options/single_post_setting.php:14
+#: ../includes/resource/options/tag_setting.php:14
+msgid "Elementor"
+msgstr ""
+
+#: ../includes/functions/functions.php:150
+msgid "Essential Real Estate Color Addon"
+msgstr ""
+
+#: ../includes/functions/functions.php:155
+msgid "Mailchimp for WordPress"
+msgstr ""
+
+#: ../includes/functions/functions.php:161
+msgid "Essential Real Estate"
+msgstr ""
+
+#: ../includes/functions/functions.php:191
+msgid "HOMY"
+msgstr ""
+
+#: ../includes/functions/functions.php:206
+#: ../includes/functions/functions.php:208
+msgid "logo"
+msgstr ""
+
+#: ../includes/functions/functions.php:324
+msgid "Home"
+msgstr ""
+
+#: ../includes/functions/functions.php:364
+#: ../includes/functions/functions.php:421
+#: ../includes/functions/functions.php:423
+msgid "Archive for "
+msgstr ""
+
+#: ../includes/functions/functions.php:376
+#: ../includes/functions/functions.php:425
+msgid "Search Results for "
+msgstr ""
+
+#: ../includes/functions/functions.php:379
+msgid "404 - Not Found"
+msgstr ""
+
+#: ../includes/functions/functions.php:391
+msgid "Search results for &ldquo;"
+msgstr ""
+
+#: ../includes/functions/functions.php:417
+msgid "Home Page "
+msgstr ""
+
+#: ../includes/functions/functions.php:427
+msgid "404 Page Not Found"
+msgstr ""
+
+#: ../includes/functions/functions.php:506
+msgid "Name"
+msgstr ""
+
+#: ../includes/functions/functions.php:510
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: ../includes/functions/functions.php:521
+msgid "Type Comment here"
+msgstr ""
+
+#: ../includes/functions/functions.php:525
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr ""
+
+#: ../includes/functions/functions.php:531
+msgid "Logged in as"
+msgstr ""
+
+#: ../includes/functions/functions.php:531
+msgid "Log out?"
+msgstr ""
+
+#: ../includes/functions/functions.php:534
+#, php-format
+msgid "Logged in as %s. Edit your profile."
+msgstr ""
+
+#: ../includes/functions/functions.php:546
+msgid "Leave A Comment"
+msgstr ""
+
+#: ../includes/functions/functions.php:547
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: ../includes/functions/functions.php:552
+msgid "Cancel reply"
+msgstr ""
+
+#: ../includes/functions/functions.php:553
+msgid "Post a Comment"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:677
+msgid "Install Required Plugins"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:683
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:687
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:689
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:793
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:795
+#: ../includes/library/class-tgm-plugin-activation.php:1815
+#: ../includes/library/class-tgm-plugin-activation.php:5239
+#: ../includes/library/class-tgm-plugin-activation.php:7337
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:797
+#: ../includes/library/class-tgm-plugin-activation.php:6497
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:799
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:803
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:807
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:811
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:813
+msgid "Dismiss this notice"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:815
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:817
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:1201
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:1203
+msgid "Update Required"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:2029
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:2029
+#: ../includes/library/class-tgm-plugin-activation.php:2035
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:2035
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4725
+msgid "Recommended"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4757
+msgid "WordPress Repository"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4763
+msgid "External Source"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4769
+msgid "Pre-Packaged"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4803
+msgid "Not Installed"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4811
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4815
+msgid "Active"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4827
+msgid "Required Update not Available"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4833
+msgid "Requires Update"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:4839
+msgid "Update recommended"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5153
+msgid "Installed version:"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5169
+msgid "Minimum required version:"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5193
+msgid "Available version:"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5239
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5267
+msgid "Plugin"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5269
+msgid "Source"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5279
+msgid "Version"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5379
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5389
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5401
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5541
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5619
+msgid "Update"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5693
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5697
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5779
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5783
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:5995
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:6047
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:6495
+msgid "Plugin activation failed."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7175
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7181
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7185
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7193
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7197
+#: ../includes/library/class-tgm-plugin-activation.php:7213
+#, php-format
+msgid "%1$s done."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7199
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7203
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7209
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7215
+msgid "All installations have been completed."
+msgstr ""
+
+#: ../includes/library/class-tgm-plugin-activation.php:7219
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:3
+msgid "404 Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:11
+msgid "404 Source Type"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:13
+#: ../includes/resource/options/archive_setting.php:13
+#: ../includes/resource/options/author_setting.php:13
+#: ../includes/resource/options/blog_setting.php:14
+#: ../includes/resource/options/category_setting.php:13
+#: ../includes/resource/options/footer_setting.php:14
+#: ../includes/resource/options/headers_setting.php:13
+#: ../includes/resource/options/search_setting.php:13
+#: ../includes/resource/options/single_post_setting.php:13
+#: ../includes/resource/options/tag_setting.php:13
+msgid "Default"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:31
+msgid "404 Default"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:38
+#: ../includes/resource/options/archive_setting.php:39
+#: ../includes/resource/options/author_setting.php:39
+#: ../includes/resource/options/blog_setting.php:41
+#: ../includes/resource/options/category_setting.php:40
+#: ../includes/resource/options/search_setting.php:40
+#: ../includes/resource/options/tag_setting.php:39
+msgid "Show Banner"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:39
+#: ../includes/resource/options/archive_setting.php:40
+#: ../includes/resource/options/author_setting.php:40
+#: ../includes/resource/options/blog_setting.php:42
+#: ../includes/resource/options/category_setting.php:41
+#: ../includes/resource/options/search_setting.php:41
+#: ../includes/resource/options/tag_setting.php:40
+msgid "Enable to show banner on blog"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:45
+#: ../includes/resource/options/archive_setting.php:46
+#: ../includes/resource/options/author_setting.php:46
+#: ../includes/resource/options/blog_setting.php:48
+#: ../includes/resource/options/category_setting.php:47
+#: ../includes/resource/options/search_setting.php:47
+#: ../includes/resource/options/tag_setting.php:46
+msgid "Banner Style"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:46
+#: ../includes/resource/options/archive_setting.php:47
+#: ../includes/resource/options/author_setting.php:47
+#: ../includes/resource/options/blog_setting.php:49
+#: ../includes/resource/options/category_setting.php:48
+#: ../includes/resource/options/search_setting.php:48
+#: ../includes/resource/options/tag_setting.php:47
+msgid "Select Banner Style"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:67
+#: ../includes/resource/options/archive_setting.php:68
+#: ../includes/resource/options/author_setting.php:68
+#: ../includes/resource/options/blog_setting.php:70
+#: ../includes/resource/options/category_setting.php:69
+#: ../includes/resource/options/search_setting.php:69
+#: ../includes/resource/options/tag_setting.php:68
+msgid "Banner Section Title"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:68
+#: ../includes/resource/options/archive_setting.php:69
+#: ../includes/resource/options/author_setting.php:69
+#: ../includes/resource/options/blog_setting.php:71
+#: ../includes/resource/options/category_setting.php:70
+#: ../includes/resource/options/search_setting.php:70
+#: ../includes/resource/options/tag_setting.php:69
+msgid "Enter the title to show in banner section"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:74
+#: ../includes/resource/options/archive_setting.php:75
+#: ../includes/resource/options/author_setting.php:75
+#: ../includes/resource/options/blog_setting.php:77
+#: ../includes/resource/options/category_setting.php:76
+#: ../includes/resource/options/search_setting.php:76
+#: ../includes/resource/options/tag_setting.php:75
+msgid "Banner Section Text"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:75
+#: ../includes/resource/options/archive_setting.php:76
+#: ../includes/resource/options/author_setting.php:76
+#: ../includes/resource/options/blog_setting.php:78
+#: ../includes/resource/options/category_setting.php:77
+#: ../includes/resource/options/search_setting.php:77
+#: ../includes/resource/options/tag_setting.php:76
+msgid "Enter the text to show in banner section"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:85
+#: ../includes/resource/options/archive_setting.php:86
+#: ../includes/resource/options/author_setting.php:86
+#: ../includes/resource/options/blog_setting.php:88
+#: ../includes/resource/options/category_setting.php:87
+#: ../includes/resource/options/search_setting.php:87
+#: ../includes/resource/options/tag_setting.php:86
+msgid "Background Image"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:86
+#: ../includes/resource/options/archive_setting.php:87
+#: ../includes/resource/options/author_setting.php:87
+#: ../includes/resource/options/blog_setting.php:89
+#: ../includes/resource/options/category_setting.php:88
+#: ../includes/resource/options/search_setting.php:88
+#: ../includes/resource/options/tag_setting.php:87
+msgid "Insert background image for banner"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:95
+msgid "404 Page Heading"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:96
+msgid "Enter 404 section Page Heading that you want to show"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:101
+msgid "404 Title"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:102
+msgid "Enter 404 section title that you want to show"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:107
+msgid "404 Page Description"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:108
+msgid "Enter 404 page description that you want to show."
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:113
+msgid "Show Button"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:114
+msgid "Enable to show back to home button."
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:120
+msgid "Button Label"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:121
+msgid "Enter back to home button label that you want to show."
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:122
+msgid "Back To Home"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:129
+msgid "Error Background Image"
+msgstr ""
+
+#: ../includes/resource/options/404_setting.php:130
+msgid "Insert error background image"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:3
+msgid "Archive Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:11
+msgid "Archive Source Type"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:32
+msgid "Archive Default"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:96
+#: ../includes/resource/options/author_setting.php:96
+#: ../includes/resource/options/blog_setting.php:99
+#: ../includes/resource/options/category_setting.php:97
+#: ../includes/resource/options/search_setting.php:97
+#: ../includes/resource/options/tag_setting.php:96
+msgid "Layout"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:97
+#: ../includes/resource/options/author_setting.php:97
+#: ../includes/resource/options/blog_setting.php:100
+#: ../includes/resource/options/category_setting.php:98
+#: ../includes/resource/options/search_setting.php:98
+#: ../includes/resource/options/tag_setting.php:97
+msgid "Select main content and sidebar alignment."
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:100
+#: ../includes/resource/options/author_setting.php:100
+#: ../includes/resource/options/blog_setting.php:104
+#: ../includes/resource/options/category_setting.php:101
+#: ../includes/resource/options/search_setting.php:101
+#: ../includes/resource/options/tag_setting.php:100
+msgid "2 Column Left"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:104
+#: ../includes/resource/options/author_setting.php:104
+#: ../includes/resource/options/blog_setting.php:108
+#: ../includes/resource/options/category_setting.php:105
+#: ../includes/resource/options/search_setting.php:105
+#: ../includes/resource/options/tag_setting.php:104
+msgid "1 Column"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:108
+#: ../includes/resource/options/author_setting.php:108
+#: ../includes/resource/options/blog_setting.php:112
+#: ../includes/resource/options/category_setting.php:109
+#: ../includes/resource/options/search_setting.php:109
+#: ../includes/resource/options/tag_setting.php:108
+msgid "2 Column Right"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:117
+#: ../includes/resource/options/author_setting.php:117
+#: ../includes/resource/options/blog_setting.php:123
+#: ../includes/resource/options/category_setting.php:118
+#: ../includes/resource/options/search_setting.php:118
+#: ../includes/resource/options/tag_setting.php:117
+msgid "Sidebar"
+msgstr ""
+
+#: ../includes/resource/options/archive_setting.php:118
+#: ../includes/resource/options/author_setting.php:118
+#: ../includes/resource/options/blog_setting.php:124
+#: ../includes/resource/options/category_setting.php:119
+#: ../includes/resource/options/search_setting.php:119
+#: ../includes/resource/options/tag_setting.php:118
+msgid "Select sidebar to show at blog listing page"
+msgstr ""
+
+#: ../includes/resource/options/author_setting.php:3
+msgid "Author Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/author_setting.php:11
+msgid "Author Source Type"
+msgstr ""
+
+#: ../includes/resource/options/author_setting.php:32
+msgid "Author Default"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:4
+msgid "Blog Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:12
+msgid "Blog Source Type"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:34
+msgid "Blog Default"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:133
+msgid "Show Post Comments"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:134
+msgid "Enable to show post comments on posts listing"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:141
+#: ../includes/resource/options/single_post_setting.php:35
+msgid "Show Author"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:142
+msgid "Enable to show author on posts listing"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:148
+msgid "Show Post Date"
+msgstr ""
+
+#: ../includes/resource/options/blog_setting.php:149
+msgid "Enable to show post data on posts listing"
+msgstr ""
+
+#: ../includes/resource/options/body_font_setting.php:9
+msgid "Body Font Settings"
+msgstr ""
+
+#: ../includes/resource/options/body_font_setting.php:25
+msgid "Use Body,Paragraph Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/body_font_setting.php:27
+msgid "Enable to customize the theme body,p tag font"
+msgstr ""
+
+#: ../includes/resource/options/body_font_setting.php:37
+msgid "Body Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/body_font_setting.php:47
+msgid "Apply options to customize the body,paragraph font for the theme"
+msgstr ""
+
+#: ../includes/resource/options/category_setting.php:3
+msgid "Category Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/category_setting.php:11
+msgid "Category Source Type"
+msgstr ""
+
+#: ../includes/resource/options/category_setting.php:33
+msgid "Category Default"
+msgstr ""
+
+#: ../includes/resource/options/color_scheme_setting.php:7
+#: ../includes/resource/options/general_setting.php:4
+#, php-format
+msgid "Style %s"
+msgstr ""
+
+#: ../includes/resource/options/color_scheme_setting.php:15
+msgid "Color Scheme Setting"
+msgstr ""
+
+#: ../includes/resource/options/color_scheme_setting.php:29
+msgid "Enable Color Scheme"
+msgstr ""
+
+#: ../includes/resource/options/color_scheme_setting.php:41
+msgid "Main Custom Color Scheme"
+msgstr ""
+
+#: ../includes/resource/options/color_scheme_setting.php:43
+#: ../includes/resource/options/color_scheme_setting.php:57
+msgid "Choose the Custom color scheme for the theme"
+msgstr ""
+
+#: ../includes/resource/options/color_scheme_setting.php:55
+msgid "Secondary Custom Color Scheme"
+msgstr ""
+
+#: ../includes/resource/options/custom_fonts_setting.php:11
+msgid "Custom Font Settings"
+msgstr ""
+
+#: ../includes/resource/options/custom_fonts_setting.php:35
+msgid ""
+"Please upload your desire font file in *.ttf,  *.otf, *.eot, *.woff format"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:4
+msgid "Footer Setting"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:12
+msgid "Footer Source Type"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:34
+msgid "Footer Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:40
+#: ../includes/resource/options/footer_setting.php:41
+msgid "Choose Footer Styles"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:45
+msgid "Footer Style 1"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:49
+msgid "Footer Style 2"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:53
+msgid "Footer Style 3"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:57
+msgid "Footer Style 4"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:61
+msgid "Footer Style 5"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:65
+msgid "Footer Style 6"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:69
+msgid "Footer Style 7"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:85
+msgid "Footer Style One Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:95
+msgid "Footer Style Two Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:102
+msgid "Footer Image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:103
+#: ../includes/resource/options/footer_setting.php:155
+msgid "Insert footer logo image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:113
+msgid "Footer Style Three Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:120
+#: ../includes/resource/options/footer_setting.php:237
+#: ../includes/resource/options/footer_setting.php:290
+msgid "Enable/Disable Newsletter Info"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:146
+#: ../includes/resource/options/sidebar_setting.php:76
+msgid "Enable/Disable Company Info"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:154
+msgid "Footer logo Image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:179
+msgid "Enable/Disable Social Icon"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:187
+#: ../includes/resource/options/footer_setting.php:212
+msgid "Enable/Disable Footer Menu"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:205
+msgid "Footer Style Four Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:230
+msgid "Footer Style Five Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:245
+msgid "Newsletter Bg Image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:246
+msgid "Insert nesletter bg image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:265
+#: ../includes/resource/options/footer_setting.php:333
+msgid "Footer Bg Image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:266
+#: ../includes/resource/options/footer_setting.php:334
+msgid "Insert footer bg image"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:283
+msgid "Footer Style Six Settings"
+msgstr ""
+
+#: ../includes/resource/options/footer_setting.php:326
+msgid "Footer Style Seven Settings"
+msgstr ""
+
+#: ../includes/resource/options/general_setting.php:7
+msgid "General Setting"
+msgstr ""
+
+#: ../includes/resource/options/general_setting.php:15
+msgid "Enable Preloader"
+msgstr ""
+
+#: ../includes/resource/options/general_setting.php:22
+msgid "Preloader Image"
+msgstr ""
+
+#: ../includes/resource/options/general_setting.php:23
+msgid "Insert preloader image"
+msgstr ""
+
+#: ../includes/resource/options/general_setting.php:29
+msgid "Enable Scroll Top"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:3
+msgid "Header Setting"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:11
+msgid "Header Source Type"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:33
+msgid "Header Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:41
+#: ../includes/resource/options/headers_setting.php:42
+msgid "Choose Header Styles"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:46
+msgid "Header Style 1"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:50
+msgid "Header Style 2"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:54
+msgid "Header Style 3"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:58
+msgid "Header Style 4"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:62
+msgid "Header Style 5"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:66
+msgid "Header Style 6"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:70
+msgid "Header Style 7"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:85
+msgid "Header Style One Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:92
+#: ../includes/resource/options/headers_setting.php:183
+#: ../includes/resource/options/headers_setting.php:267
+#: ../includes/resource/options/headers_setting.php:352
+#: ../includes/resource/options/headers_setting.php:430
+#: ../includes/resource/options/headers_setting.php:536
+#: ../includes/resource/options/headers_setting.php:623
+#: ../includes/resource/options/sidebar_setting.php:16
+msgid "Enable Logo"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:100
+#: ../includes/resource/options/headers_setting.php:191
+#: ../includes/resource/options/headers_setting.php:275
+#: ../includes/resource/options/headers_setting.php:360
+#: ../includes/resource/options/headers_setting.php:438
+#: ../includes/resource/options/headers_setting.php:544
+#: ../includes/resource/options/headers_setting.php:631
+#: ../includes/resource/options/sidebar_setting.php:23
+msgid "Logo Image"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:101
+#: ../includes/resource/options/headers_setting.php:192
+#: ../includes/resource/options/headers_setting.php:276
+#: ../includes/resource/options/headers_setting.php:361
+#: ../includes/resource/options/headers_setting.php:439
+#: ../includes/resource/options/headers_setting.php:545
+#: ../includes/resource/options/headers_setting.php:632
+#: ../includes/resource/options/sidebar_setting.php:24
+msgid "Insert site logo image"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:107
+#: ../includes/resource/options/headers_setting.php:198
+#: ../includes/resource/options/headers_setting.php:282
+#: ../includes/resource/options/headers_setting.php:367
+#: ../includes/resource/options/headers_setting.php:445
+#: ../includes/resource/options/headers_setting.php:551
+#: ../includes/resource/options/headers_setting.php:638
+#: ../includes/resource/options/sidebar_setting.php:30
+msgid "Logo Dimentions"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:108
+#: ../includes/resource/options/headers_setting.php:199
+#: ../includes/resource/options/headers_setting.php:283
+#: ../includes/resource/options/headers_setting.php:368
+#: ../includes/resource/options/headers_setting.php:446
+#: ../includes/resource/options/headers_setting.php:552
+#: ../includes/resource/options/headers_setting.php:639
+#: ../includes/resource/options/sidebar_setting.php:31
+msgid "Select Logo Dimentions"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:117
+msgid "Enable/Disable Header Topbar"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:132
+#: ../includes/resource/options/headers_setting.php:208
+#: ../includes/resource/options/headers_setting.php:292
+#: ../includes/resource/options/headers_setting.php:397
+#: ../includes/resource/options/headers_setting.php:475
+#: ../includes/resource/options/headers_setting.php:583
+#: ../includes/resource/options/headers_setting.php:648
+msgid "Enable/Disable Login Icon"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:152
+#: ../includes/resource/options/headers_setting.php:228
+#: ../includes/resource/options/headers_setting.php:312
+#: ../includes/resource/options/headers_setting.php:496
+#: ../includes/resource/options/headers_setting.php:562
+#: ../includes/resource/options/headers_setting.php:668
+msgid "Enable/Disable Listing Button"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:176
+msgid "Header Style Two Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:249
+#: ../includes/resource/options/headers_setting.php:333
+#: ../includes/resource/options/headers_setting.php:517
+msgid "Enable/Disable Sidebar Icon"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:260
+msgid "Header Style Three Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:345
+msgid "Header Style Four Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:377
+msgid "Enable/Disable Phone No."
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:411
+#: ../includes/resource/options/headers_setting.php:604
+msgid "Enable/Disable Search Form Icon"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:423
+msgid "Header Style Five Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:455
+msgid "Enable/Disable Email Address."
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:529
+msgid "Header Style Six Settings"
+msgstr ""
+
+#: ../includes/resource/options/headers_setting.php:616
+msgid "Header Style Seven Settings"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:9
+msgid "Heading Settings"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:33
+msgid "Use H1 Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:37
+msgid "Enable to customize the theme heading h1 tag font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:57
+msgid "H1 Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:77
+msgid "Apply options to customize the h1 heading font for the theme"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:133
+msgid "Use H2 Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:137
+msgid "Enable to customize the theme heading h2 tag font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:157
+msgid "H2 Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:177
+msgid "Apply options to customize the h2 heading font for the theme"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:235
+msgid "Use H3 Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:239
+msgid "Enable to customize the theme heading h3 tag font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:259
+msgid "H3 Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:279
+msgid "Apply options to customize the h3 heading  for the theme"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:337
+msgid "Use H4 Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:341
+msgid "Enable to customize the theme heading h4 tag font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:361
+msgid "H4 Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:381
+msgid "Apply options to customize the h4 heading font for the theme"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:439
+msgid "Use H5 Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:443
+msgid "Enable to customize the theme heading h5 tag font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:463
+msgid "H5 Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:483
+msgid "Apply options to customize the h5 heading font for the theme"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:541
+msgid "Use H6 Custom Font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:545
+msgid "Enable to customize the theme heading h6 tag font"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:565
+msgid "H6 Font Typography"
+msgstr ""
+
+#: ../includes/resource/options/heading_setting.php:585
+msgid "Apply options to customize the h6 heading font for the theme"
+msgstr ""
+
+#: ../includes/resource/options/language_setting.php:9
+msgid "Language Settings"
+msgstr ""
+
+#: ../includes/resource/options/language_setting.php:25
+msgid "Please upload .mo language file"
+msgstr ""
+
+#: ../includes/resource/options/logo_setting.php:3
+msgid "Favicon Setting"
+msgstr ""
+
+#: ../includes/resource/options/logo_setting.php:12
+msgid "Favicon"
+msgstr ""
+
+#: ../includes/resource/options/logo_setting.php:13
+msgid "Insert site favicon image"
+msgstr ""
+
+#: ../includes/resource/options/search_setting.php:3
+msgid "Search Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/search_setting.php:11
+msgid "Search Source Type"
+msgstr ""
+
+#: ../includes/resource/options/search_setting.php:33
+msgid "Search Default"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:5
+msgid "Sidebar Settings"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:45
+msgid "Number of post"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:46
+msgid "4"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:52
+msgid "Order By"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:55
+msgid "Date"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:57
+msgid "Menu Order"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:58
+msgid "Random"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:65
+msgid "Order"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:68
+msgid "DESC"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:69
+msgid "ASC"
+msgstr ""
+
+#: ../includes/resource/options/sidebar_setting.php:106
+msgid "Enable/Disable Social Icons"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:3
+msgid "Single Post Settings"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:11
+msgid "Single Post Source Type"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:21
+msgid "Post Default"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:28
+msgid "Show Date"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:29
+msgid "Enable to show post publish date on posts detail page"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:36
+msgid "Enable to show author on posts detail page"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:42
+msgid "Show Comments"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:43
+msgid "Enable to show number of comments on posts single page"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:49
+msgid "Show Facebook Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:50
+msgid "Enable to show Post Share to Facebook"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:56
+msgid "Show Twitter Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:57
+msgid "Enable to show Post Share to Twitter"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:63
+msgid "Show Linkedin Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:64
+msgid "Enable to show Post Share to Linkedin"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:70
+msgid "Show Pinterest Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:71
+msgid "Enable to show Post Share to Pinterest"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:77
+msgid "Show Reddit Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:78
+msgid "Enable to show Post Share to Reddit"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:84
+msgid "Show Tumblr Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:85
+msgid "Enable to show Post Share to Tumblr"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:91
+msgid "Show Digg Post Share"
+msgstr ""
+
+#: ../includes/resource/options/single_post_setting.php:92
+msgid "Enable to show Post Share to Digg"
+msgstr ""
+
+#: ../includes/resource/options/social_setting.php:3
+msgid "Social Setting"
+msgstr ""
+
+#: ../includes/resource/options/social_setting.php:20
+msgid "Choose Social Media"
+msgstr ""
+
+#: ../includes/resource/options/tag_setting.php:3
+msgid "Tag Page Settings"
+msgstr ""
+
+#: ../includes/resource/options/tag_setting.php:11
+msgid "Tag Source Type"
+msgstr ""
+
+#: ../includes/resource/options/tag_setting.php:32
+msgid "Tag Default"
+msgstr ""
+
+#: ../includes/resource/options/typography_setting.php:9
+msgid "Typography Settings"
+msgstr ""
+
+#: ../page.php:116
+msgid "Pages:"
+msgstr ""
+
+#: ../search.php:130
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: ../searchform1.php:15
+msgid "Buy Apartments, Rent Condos, Sell Houses"
+msgstr ""
+
+#: ../single-project.php:97
+msgid "Next PROJECT"
+msgstr ""
+
+#: ../single.php:68
+msgid "Pages: "
+msgstr ""
+
+#: ../single.php:74
+msgid "Tag:"
+msgstr ""
+
+#: ../templates/blog-single/author_box.php:11
+msgid "By"
+msgstr ""
+
+#: ../templates/blog-single/single-content.php:103
+msgid "By "
+msgstr ""
+
+#: ../templates/blog-single/single-content.php:141
+msgid "Tags:"
+msgstr ""
+
+#: ../templates/blog-single/tags.php:37
+msgid "tags:"
+msgstr ""
+
+#: ../templates/blog-single/tags.php:71
+msgid "categories:"
+msgstr ""
+
+#: ../templates/blog/blog.php:38
+msgid "Read More"
+msgstr ""
+
+#: ../templates/custom-posts/single-project.php:33
+msgid "Posted In:"
+msgstr ""
+
+#: ../templates/custom-posts/single-project.php:97
+msgid "closed"
+msgstr ""
+
+#: ../templates/custom-posts/single-project.php:119
+msgid "Social Sharing:"
+msgstr ""
+
+#: ../templates/footer/footer_v2.php:33 ../templates/footer/footer_v3.php:78
+msgid "Awesome Logo"
+msgstr ""
